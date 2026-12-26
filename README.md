@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Ranbo Lemita 👋
 
-<!--
-**ranbolemita-png/ranbolemita-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Computer Science student at Mizan Tepi University,
+learning web penetration testing and reverse engineering.
 
-Here are some ideas to get you started:
+### 🌐 [Visit my portfolio](https://ranbolemita-png.github.io/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [CyberShield Enterprise](https://github.com/ranbolemita-png/CyberShield-Enterprise): security auditing and monitoring dashboard (Python, Flask)
+- [MTU Student Registration System](https://github.com/ranbolemita-png/Student-Registration-System): registration system with admin dashboard (Node.js)
+
+## Skills
+C · C++ · Java · Python · Assembly · JavaScript · PHP · Node.js · SQL
+
+## Currently learning
+Cybersecurity training at Geez Tech and practice on TryHackMe
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/ranbo-lemita-107860401/) · ranbolemita@gmail.com
